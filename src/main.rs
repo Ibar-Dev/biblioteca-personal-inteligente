@@ -1,3 +1,3 @@
 fn main() {
-    println!("Hola, GitHub ibar personal");
+    println!("Conexion SSH");
 }
