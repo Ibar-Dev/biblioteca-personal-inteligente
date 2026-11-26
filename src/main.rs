@@ -1,8 +1,21 @@
+//use std::fmt::Debug;
+
 mod biblioteca_libros;
-use biblioteca_libros::obtener_biblioteca;
+use biblioteca_libros::biblioteca;
 
 fn main() {
-    println!("Hola desde CachyOS");
+    println!("Hola desde Oxxeo");
 
-    println!("{obtener_biblioteca}")
+    mostrame_contador();
+}
+
+fn mostrame_contador() -> i32 {
+    let mut contador = 0;
+
+    for _ in 0..=9 {
+        contador += 1;
+        println!("En esta vuelta contador vale: {contador}")
+    }
+    println!("Contador se ha quedado en {contador}");
+    contador
 }

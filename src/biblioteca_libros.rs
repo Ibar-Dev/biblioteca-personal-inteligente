@@ -1,4 +1,6 @@
-pub fn obtener_biblioteca() -> Vec<String> {
+//biblioteca_libros.rs
+
+pub fn biblioteca() -> Vec<String> {
     vec![
         String::from("Clean Code"),
         String::from("The Pragmatic Programmer"),
