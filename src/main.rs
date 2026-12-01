@@ -28,8 +28,26 @@ fn main() {
 
     for pj in personaje.iter() {
         println!(
-            "Este personaje es {}, con un nivel de {} y una vida de {}",
+            "Nombre: {}\nNivel: {}\nvida: {}\n",
             pj.nombre, pj.nivel, pj.vida
-        )
+        );
+    }
+
+    for pj in personaje.iter() {
+        if pj.nombre == "Gandalf" {
+            println!("{}", pj.nombre);
+        }
+    }
+
+    for pj in personaje.iter() {
+        if pj.nivel >= 20 {
+            println!("{}", pj.nombre);
+        }
+    }
+
+    for pj in personaje.iter() {
+        if pj.vida < 120 {
+            println!("{}", pj.nombre)
+        }
     }
 }
