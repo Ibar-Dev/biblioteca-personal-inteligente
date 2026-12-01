@@ -8,8 +8,7 @@ struct Personaje {
 fn main() {
     println!("Hola Desde casa a 01/12/2026");
 
-    let personaje = vec![
-        Personaje {
+    let personaje = [Personaje {
             nombre: String::from("Aragorn"),
             nivel: 20,
             vida: 150,
@@ -23,8 +22,7 @@ fn main() {
             nombre: String::from("Frodo"),
             nivel: 10,
             vida: 80,
-        },
-    ];
+        }];
 
     for pj in personaje.iter() {
         println!(
